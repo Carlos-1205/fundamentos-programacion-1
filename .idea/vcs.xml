@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="VcsDirectoryMappings">
+<<<<<<< HEAD
     <mapping directory="" vcs="Git" />
+=======
+    <mapping directory="$PROJECT_DIR$/base-bot-telegram-web" vcs="Git" />
+>>>>>>> ef980fd98b8a51c7ccef93decc0298f01a2bb5e5
   </component>
 </project>

@@ -9,5 +9,8 @@
         <module name="bot-cliente-api" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="bot-cliente-api" target="17" />
+    </bytecodeTargetLevel>
   </component>
 </project>
